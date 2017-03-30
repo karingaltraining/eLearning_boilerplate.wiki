@@ -4,6 +4,6 @@ This includes all of the documentation, ready to clone and start using to plan t
 
 # Process
 ## planning
- - project plan and scope
+Project plan
 
 ## test
